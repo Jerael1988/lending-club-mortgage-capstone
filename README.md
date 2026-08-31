@@ -59,6 +59,38 @@ Data Analytics Capstone Project - Mortgage Loan Analysis using SQL, Python, and 
 4. Execute SQL queries for database setup
 5. View visualizations and results in `reports/`
 
+## Cloud Infrastructure (AWS)
+
+### S3 (Data Storage)
+- ✅ Created S3 bucket: `jerael-lending-club-data`
+- ✅ Uploaded cleaned dataset: 1.4GB CSV file
+- ✅ Data accessible from cloud for scalability
+
+### RDS (Relational Database)
+- ✅ Created Aurora PostgreSQL serverless database
+- ✅ Database name: `database-2`
+- ✅ Configuration: Serverless (auto-scales 0-4 ACUs)
+- ✅ Ready for data ingestion
+
+### Architecture Overview
+This project demonstrates cloud-native data analytics:
+1. **Raw Data** → S3 bucket (cloud storage)
+2. **Database** → RDS PostgreSQL (managed database)
+3. **Analysis** → Query cloud database with SQL
+4. **Scalability** → Infrastructure handles millions of records
+
+### Next Steps
+- Load CSV data from S3 into RDS
+- Run SQL queries on cloud database
+- Create cloud-based analytics pipeline
+- Implement automated data refresh
+
+### Technical Skills Demonstrated
+- AWS S3 for data storage
+- AWS RDS database management
+- Cloud infrastructure design
+- Scalable data architecture
+
 ## Author
 **Jerael White**  
 Data Analyst | Google Data Analytics Certified  
